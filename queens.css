@@ -1,0 +1,98 @@
+/* تنسيق الصفحة */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5ed;
+    color: #333;
+}
+
+/* تنسيق الرأس */
+header {
+    background-color: #355e3b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* تنسيق القائمة */
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* تأثير مرور الماوس */
+nav a:hover {
+    color: #c6e5b3;
+}
+
+/* القسم الرئيسي */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #e2eadb;
+}
+
+.button {
+    display: inline-block;
+    background-color: #355e3b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* قسم النباتات */
+#plants {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.plants-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.plant {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* صور النباتات */
+.plant img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* الأقسام */
+#about,
+#contact {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* أسفل الصفحة */
+footer {
+    background-color: #355e3b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
